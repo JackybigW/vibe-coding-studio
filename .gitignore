@@ -10,16 +10,22 @@ build/
 *.egg
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage/
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# Environment files (NEVER commit secrets)
+# Environment files & credentials (NEVER commit secrets)
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
+*.pem
+*.key
 
 # Database
 *.db
@@ -41,7 +47,7 @@ app/frontend/.vite/
 .AppleDouble
 .LSOverride
 
-# IDE
+# IDE & Editors
 .idea/
 .vscode/
 *.swp
@@ -52,11 +58,9 @@ app/frontend/.vite/
 app/backend/alembic/versions/__pycache__/
 .worktrees/
 
-# Local planning / instruction artifacts
-docs/superpowers/plans/
+# Local planning / assistant artifacts
+docs/superpowers/
 README.pdf
-
-# AI assistant config (local only)
 CLAUDE.md
 gemini.md
 GEMINI.md

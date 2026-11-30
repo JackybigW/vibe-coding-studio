@@ -70,9 +70,9 @@ As a result:
 
 Relevant files:
 
-- [app/frontend/src/components/ChatPanel.tsx](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/frontend/src/components/ChatPanel.tsx)
-- [app/backend/openmanus_runtime/streaming.py](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/backend/openmanus_runtime/streaming.py)
-- [app/backend/routers/agent_runtime.py](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/backend/routers/agent_runtime.py)
+- [app/frontend/src/components/ChatPanel.tsx](../../app/frontend/src/components/ChatPanel.tsx)
+- [app/backend/openmanus_runtime/streaming.py](../../app/backend/openmanus_runtime/streaming.py)
+- [app/backend/routers/agent_runtime.py](../../app/backend/routers/agent_runtime.py)
 
 Current behavior:
 
@@ -86,9 +86,9 @@ This is the immediate reason users see terminal commands and code-oriented paylo
 
 Relevant files:
 
-- [app/frontend/src/contexts/WorkspaceContext.tsx](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/frontend/src/contexts/WorkspaceContext.tsx)
-- [app/backend/routers/agent_runtime.py](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/backend/routers/agent_runtime.py)
-- [app/backend/openmanus_runtime/tool/file_operators.py](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/backend/openmanus_runtime/tool/file_operators.py)
+- [app/frontend/src/contexts/WorkspaceContext.tsx](../../app/frontend/src/contexts/WorkspaceContext.tsx)
+- [app/backend/routers/agent_runtime.py](../../app/backend/routers/agent_runtime.py)
+- [app/backend/openmanus_runtime/tool/file_operators.py](../../app/backend/openmanus_runtime/tool/file_operators.py)
 
 Current behavior:
 
@@ -102,8 +102,8 @@ This is the immediate reason the right editor lags behind the actual coding work
 
 Relevant files:
 
-- [app/backend/routers/preview_gateway.py](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/backend/routers/preview_gateway.py)
-- [app/frontend/src/pages/ProjectWorkspace.tsx](/Users/jackywang/Documents/atoms/.worktrees/feature-leader-engineer-realtime-orchestration/app/frontend/src/pages/ProjectWorkspace.tsx)
+- [app/backend/routers/preview_gateway.py](../../app/backend/routers/preview_gateway.py)
+- [app/frontend/src/pages/ProjectWorkspace.tsx](../../app/frontend/src/pages/ProjectWorkspace.tsx)
 
 Current behavior:
 

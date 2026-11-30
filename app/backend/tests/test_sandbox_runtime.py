@@ -1276,7 +1276,7 @@ def test_database_service_import_registers_workspace_runtime_model():
     )
     result = subprocess.run(
         [sys.executable, "-c", script],
-        cwd="/Users/jackywang/Documents/atoms/app/backend",
+        cwd=str(Path(__file__).resolve().parents[1]),
         capture_output=True,
         text=True,
         check=False,

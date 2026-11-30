@@ -64,9 +64,9 @@ As a result:
 
 Relevant files:
 
-- [app/frontend/src/lib/workspaceRuntime.ts](/Users/jackywang/Documents/atoms/.worktrees/feature-app-view-preview/app/frontend/src/lib/workspaceRuntime.ts)
-- [app/frontend/src/pages/ProjectWorkspace.tsx](/Users/jackywang/Documents/atoms/.worktrees/feature-app-view-preview/app/frontend/src/pages/ProjectWorkspace.tsx)
-- [app/backend/routers/workspace_runtime.py](/Users/jackywang/Documents/atoms/.worktrees/feature-app-view-preview/app/backend/routers/workspace_runtime.py)
+- [app/frontend/src/lib/workspaceRuntime.ts](../../app/frontend/src/lib/workspaceRuntime.ts)
+- [app/frontend/src/pages/ProjectWorkspace.tsx](../../app/frontend/src/pages/ProjectWorkspace.tsx)
+- [app/backend/routers/workspace_runtime.py](../../app/backend/routers/workspace_runtime.py)
 
 Problems:
 
@@ -78,9 +78,9 @@ Problems:
 
 Relevant files:
 
-- [docker/atoms-sandbox/start-dev](/Users/jackywang/Documents/atoms/.worktrees/feature-app-view-preview/docker/atoms-sandbox/start-dev)
-- [app/backend/routers/agent_runtime.py](/Users/jackywang/Documents/atoms/.worktrees/feature-app-view-preview/app/backend/routers/agent_runtime.py)
-- [app/backend/services/sandbox_runtime.py](/Users/jackywang/Documents/atoms/.worktrees/feature-app-view-preview/app/backend/services/sandbox_runtime.py)
+- [docker/atoms-sandbox/start-dev](../../docker/atoms-sandbox/start-dev)
+- [app/backend/routers/agent_runtime.py](../../app/backend/routers/agent_runtime.py)
+- [app/backend/services/sandbox_runtime.py](../../app/backend/services/sandbox_runtime.py)
 
 Problems:
 
