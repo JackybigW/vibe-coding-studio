@@ -113,7 +113,7 @@ export default function CodeEditor() {
   // When files change (e.g. AI writes new files), update open tabs and auto-expand dirs
   useEffect(() => {
     if (files.length === 0) {
-      setTabs([]);
+      setTabs((prev) => (prev.length === 0 ? prev : []));
       setActiveTab("");
       return;
     }
