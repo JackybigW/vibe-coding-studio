@@ -65,7 +65,7 @@ As a result:
 
 Relevant file:
 
-- [skills/system_prompt.md](/Users/jackywang/Documents/atoms/skills/system_prompt.md)
+- [skills/system_prompt.md](../../skills/system_prompt.md)
 
 The reference prompt assumes these workflow primitives already exist:
 
@@ -83,9 +83,9 @@ This means the prompt is not self-sufficient. It is written for a runtime that a
 
 Relevant files:
 
-- [app/backend/services/engineer_runtime.py](/Users/jackywang/Documents/atoms/app/backend/services/engineer_runtime.py)
-- [app/backend/openmanus_runtime/prompt/swe.py](/Users/jackywang/Documents/atoms/app/backend/openmanus_runtime/prompt/swe.py)
-- [app/backend/openmanus_runtime/tool/file_operators.py](/Users/jackywang/Documents/atoms/app/backend/openmanus_runtime/tool/file_operators.py)
+- [app/backend/services/engineer_runtime.py](../../app/backend/services/engineer_runtime.py)
+- [app/backend/openmanus_runtime/prompt/swe.py](../../app/backend/openmanus_runtime/prompt/swe.py)
+- [app/backend/openmanus_runtime/tool/file_operators.py](../../app/backend/openmanus_runtime/tool/file_operators.py)
 
 Current behavior:
 
@@ -106,9 +106,9 @@ Missing behavior:
 
 Relevant files:
 
-- [s03_todo_write.py](/Users/jackywang/Documents/learn/learn-claude-code/agents/s03_todo_write.py)
-- [s05_skill_loading.py](/Users/jackywang/Documents/learn/learn-claude-code/agents/s05_skill_loading.py)
-- [s07_task_system.py](/Users/jackywang/Documents/learn/learn-claude-code/agents/s07_task_system.py)
+- `s03_todo_write.py`
+- `s05_skill_loading.py`
+- `s07_task_system.py`
 
 Important takeaways:
 
