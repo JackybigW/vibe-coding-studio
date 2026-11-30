@@ -1,0 +1,65 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Vibe Coding Studio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear and concise summary of what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps to reproduce the issue.
+      placeholder: |
+        1. Create a new project in the workspace
+        2. Send prompt "..."
+        3. Observe error in ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Frontend Workspace / Editor
+        - Engineer Agent Runtime / LLM
+        - Docker Sandbox / Preview Gateway
+        - Authentication / Database
+        - Deployment / Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, Node/pnpm version, Docker version, and LLM provider (redact any secrets).
+      placeholder: |
+        - OS: macOS / Ubuntu 22.04
+        - Python: 3.11
+        - Node / pnpm: 20 / 9
+        - Docker: 27.x
+        - Model provider: MiniMax / MiMo / DeepSeek / Other
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Screenshots
+      description: Relevant terminal logs, backend stack traces, or screenshots (ensure API keys and tokens are redacted).
+      render: text
